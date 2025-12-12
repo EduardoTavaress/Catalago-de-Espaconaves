@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "X-Wing",
+    "model": "T-65B X-Wing",
+    "category": "Starfighter",
+    "description": "O T-65B X-Wing é o lendário caça estelar da Aliança Rebelde, projetado para proporcionar excelente equilíbrio entre velocidade, resistência e poder de fogo.",
+    "imageUrl": "/x-wing.jpg"
+  },
+  {
+    "id": 2,
+    "name": "TIE Fighter",
+    "model": "Twin Ion Engine Starfighter",
+    "category": "Starfighter",
+    "description": "O TIE Fighter é a nave padrão da frota imperial, caracterizada por seu design ameaçador, extrema agilidade e ausência de escudos defensivos.",
+    "imageUrl": "/TIE-Fighter.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Millennium Falcon",
+    "model": "YT-1300 Light Freighter",
+    "category": "Freighter",
+    "description": "A Millennium Falcon é uma das naves mais emblemáticas da galáxia, famosa por sua aparência modificada, incrível velocidade e histórico lendário.",
+    "imageUrl": "/Million.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Corellian Corvette",
+    "model": "CR90 Corvette",
+    "category": "Corvette",
+    "description": "A CR90 Corvette é uma nave consular elegante, inicialmente projetada para missões diplomáticas, mas amplamente utilizada em confrontos militares.",
+    "imageUrl": "/Corellian-Corvette.jpg"
+  }
+]
